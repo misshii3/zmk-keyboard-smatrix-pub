@@ -2,7 +2,7 @@ file_format: "1"
 id: SpritMatrix
 name: SpritMatrix
 type: shield
-url: https://github.com/misshii3/zmk-smatrix
+url: https://github.com/misshii3/zmk-smatrix50
 requires: [seeeduino_xiao_ble]
 features:
   - keys

@@ -16,7 +16,7 @@ SplitMatrix50 は、左右分割とオーソリニア配列のワイヤレス50�
 <br>
 
 - 取扱説明書（セットアップ手順、注意事項など）はこちら
-  - [SplitMatrix50 取扱説明書](https://github.com/misshii3/zmk-smatrix/blob/main/MANUAL.md)
+  - [SplitMatrix50 取扱説明書](https://github.com/misshii3/zmk-smatrix50/blob/main/MANUAL.md)
 <br>
 
 
