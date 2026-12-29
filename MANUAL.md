@@ -3,7 +3,7 @@
 最新の取扱説明書は、以下でご確認ください。
 <br>
 <p align="center">
-    <a href="https://github.com/misshii3/zmk-smatrix50/blob/main/MANUAL.md">https://github.com/misshii3/zmk-smatrix50/blob/main/MANUAL.md</a>
+    <a href="https://github.com/misshii3/SplitMatrix50-zmk/blob/main/MANUAL.md">https://github.com/misshii3/SplitMatrix50-zmk/blob/main/MANUAL.md</a>
 </p>
 <p align="center">
     <img src="img/QR_MANUAL.png" width="100">
@@ -246,15 +246,15 @@ GitHubを使用し、動作確認済みのリポジトリをフォーク（コ�
 <br>
 
 <a id="sec-6-6-2"></a>
-#### 6.6.2 zmk-smatrix50リポジトリをフォークする
- **ご自身のGitHubにサインインした後**、検索ボックスに `misshii3/zmk-smatrix50` を入力
+#### 6.6.2 SplitMatrix50-zmkリポジトリをフォークする
+ **ご自身のGitHubにサインインした後**、検索ボックスに `misshii3/SplitMatrix50-zmk` を入力
 <br>
 <p align="center">
     <img src="img/README_2025-09-12-01-07-48.png" width="600">
 </p>
 <br>
 
-`misshii3/zmk-smatrix50`を選択する
+`misshii3/SplitMatrix50-zmk`を選択する
 <br>
 <p align="center">
     <img src="img/README_2025-09-12-19-09-47.png" width="600">
@@ -269,7 +269,7 @@ GitHubを使用し、動作確認済みのリポジトリをフォーク（コ�
 <br>
 
 「Create a new fork」ボタンを選択する。\
-これで、あなたのGitHubアカウントに`zmk-smatrix50`が、フォーク（コピー）されます。
+これで、あなたのGitHubアカウントに`SplitMatrix50-zmk`が、フォーク（コピー）されます。
 <br>
 <p align="center">
     <img src="img/README_2025-09-12-19-14-10.png" width="600">
@@ -470,7 +470,7 @@ SplitMatrix50のキーを押下し、PCでキー入力が可能か確認して�
 </p>
 <br>
 
-- 「Only select repositories」→「Select repositories」→「zmk-smatrix50」を選択します。
+- 「Only select repositories」→「Select repositories」→「SplitMatrix50-zmk」を選択します。
 <br>
 <p align="center">
   <img src="img/README_2025-09-13-19-02-18.png" width="300">
@@ -485,7 +485,7 @@ SplitMatrix50のキーを押下し、PCでキー入力が可能か確認して�
 <br>
 
 - ここまでの操作により、KeymapEditorがあなたのGitHubアカウントに接続されました。
-- これで、あなたのGitHubリポジトリ`zmk-smatrix50`のキーマップを、KeymapEditorで編集することができます。
+- これで、あなたのGitHubリポジトリ`SplitMatrix50-zmk`のキーマップを、KeymapEditorで編集することができます。
 
 <br>
 
